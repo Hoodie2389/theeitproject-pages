@@ -870,16 +870,24 @@ form legend { font-family: var(--font-display); font-size: 1.5rem; padding: 0 12
 .hero-slide--graphic .hero-slide__image { object-fit: contain; }
 
 /* ---- Partner logos ---------------------------------------------------- */
-.partners-section { background: var(--white); border-top: 1px solid var(--line-soft); }
-.partner-marquee { overflow: hidden; margin-top: 40px; padding-block: 24px; }
+.partners-section { background: var(--white); border-top: 1px solid var(--line-soft); padding-block: clamp(64px, 8vw, 96px); }
+.partners-section .section-head { margin-bottom: 0; }
+.partners-section h2 { scroll-margin-top: calc(var(--nav-h) + 24px); }
+.partners-section--past { padding-top: 0; border-top: 0; }
+.partner-marquee { overflow: hidden; margin-top: 32px; padding-block: 8px; border-block: 1px solid var(--line-soft); }
 .partner-track { display: flex; width: max-content; animation: partners-scroll 42s linear infinite; }
-.partner-set { display: flex; align-items: center; gap: 72px; padding-inline: 36px; }
-.partner-logo { width: 220px; height: 100px; display: grid; place-items: center; }
-.partner-logo img { max-width: 100%; max-height: 82px; width: auto; height: auto; }
+.partner-set { display: flex; align-items: center; gap: 56px; padding-inline: 28px; }
+.partner-logo { flex-shrink: 0; width: 220px; height: 168px; display: grid; place-items: center; }
+.partner-logo img { max-width: 100%; max-height: 96px; width: auto; height: auto; object-fit: contain; }
+/* Conservative MAW clear space exceeds the full rendered logo height on every side. */
+.partner-logo--maw { width: 288px; padding: 54px; }
+.partner-logo--maw img { width: 180px; max-height: none; }
+.partner-logo--moms img { width: 112px; max-height: 112px; }
+.partner-logo--infiniti img { width: 180px; max-height: 116px; }
 .partner-marquee:hover .partner-track,
 .partner-marquee:focus-within .partner-track,
 .partner-marquee[data-paused="true"] .partner-track { animation-play-state: paused; }
-.partner-controls { text-align: center; margin-top: 12px; }
+.partner-controls { text-align: center; margin-top: 16px; }
 @keyframes partners-scroll { to { transform: translateX(-50%); } }
 
 /* ---- Past event cards and recaps ------------------------------------- */
@@ -940,8 +948,12 @@ form legend { font-family: var(--font-display); font-size: 1.5rem; padding: 0 12
   .archive-hero .eyebrow { justify-content: flex-start; }
   .archive-lead { font-size: 1rem; }
   .partner-set { gap: 40px; padding-inline: 20px; }
-  .partner-logo { width: 170px; height: 80px; }
-  .partner-logo img { max-height: 64px; }
+  .partner-logo { width: 190px; height: 156px; }
+  .partner-logo img { max-height: 88px; }
+  .partner-logo--maw { width: 256px; padding: 48px; }
+  .partner-logo--maw img { width: 160px; max-height: none; }
+  .partner-logo--moms img { width: 100px; max-height: 100px; }
+  .partner-logo--infiniti img { width: 150px; max-height: 100px; }
   .hero--carousel .carousel-controls { flex-wrap: wrap; column-gap: 12px; row-gap: 4px; }
   .carousel-toggle { flex-basis: 100%; }
   .photo-viewer { width: calc(100vw - 16px); padding: 12px; }

@@ -552,7 +552,8 @@
     "src": "assets/img/partners/canadian-international-school.webp",
     "width": 516,
     "height": 114,
-    "source_url": "https://drive.google.com/file/d/1cyzYdLQldk2CJqlVYDCRor8mPizw9LyN/view"
+    "source_url": "https://drive.google.com/file/d/1cyzYdLQldk2CJqlVYDCRor8mPizw9LyN/view",
+    "partner_status": "current"
   },
   {
     "group": "partners",
@@ -560,7 +561,8 @@
     "src": "assets/img/partners/endless-smiles-foundation.webp",
     "width": 600,
     "height": 129,
-    "source_url": "https://drive.google.com/file/d/1vsogEJOXSqTIiXi5g28wB4TNJtpT0D8V/view"
+    "source_url": "https://drive.google.com/file/d/1vsogEJOXSqTIiXi5g28wB4TNJtpT0D8V/view",
+    "partner_status": "current"
   },
   {
     "group": "partners",
@@ -568,6 +570,34 @@
     "src": "assets/img/partners/timbre-plus.webp",
     "width": 600,
     "height": 134,
-    "source_url": "https://drive.google.com/file/d/1HlaHvId0uirRLKVwTb00LX5K-cQE8ZMC/view"
+    "source_url": "https://drive.google.com/file/d/1HlaHvId0uirRLKVwTb00LX5K-cQE8ZMC/view",
+    "partner_status": "current"
+  },
+  {
+    "group": "partners",
+    "role": "partner-logo",
+    "src": "assets/img/partners/make-a-wish-singapore.webp",
+    "width": 3383,
+    "height": 944,
+    "source": "Artwork supplied by The EIT Project on 2026-12-13",
+    "partner_status": "current"
+  },
+  {
+    "group": "partners",
+    "role": "partner-logo",
+    "src": "assets/img/partners/moms-daily.webp",
+    "width": 448,
+    "height": 448,
+    "source": "Artwork supplied by The EIT Project on 2026-12-13",
+    "partner_status": "past"
+  },
+  {
+    "group": "partners",
+    "role": "partner-logo",
+    "src": "assets/img/partners/infiniti-jewels.webp",
+    "width": 993,
+    "height": 640,
+    "source": "Artwork supplied by The EIT Project on 2026-12-13",
+    "partner_status": "past"
   }
 ]

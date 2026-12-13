@@ -72,7 +72,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
   <link rel="preload" as="image" href="assets/img/carousel/concert-community.webp" />
-  <link rel="stylesheet" href="css/style.css?v=20261213-1" />
+  <link rel="stylesheet" href="css/style.css?v=20261213-2" />
 </head>
 <body>
   <a class="skip-link" href="#mainContent">Skip to content</a>
@@ -245,18 +245,50 @@
   <section class="partners-section pad-y" aria-labelledby="partnersTitle">
     <div class="container">
       <div class="section-head center"><span class="eyebrow">Better Together</span><h2 id="partnersTitle">Our Partners</h2><p>Connecting young musicians with opportunities, communities, and a shared purpose.</p></div>
-      <div class="partner-marquee" data-partner-marquee><div class="partner-track"><div class="partner-set"><div class="partner-logo"><img src="assets/img/partners/canadian-international-school.webp" width="516" height="114" alt="Canadian International School" loading="lazy" /></div>
-<div class="partner-logo"><img src="assets/img/partners/endless-smiles-foundation.webp" width="600" height="129" alt="Endless Smiles Foundation" loading="lazy" /></div>
-<div class="partner-logo"><img src="assets/img/partners/timbre-plus.webp" width="600" height="134" alt="Timbre+" loading="lazy" /></div>
-<div class="partner-logo" aria-hidden="true"><img src="assets/img/partners/canadian-international-school.webp" width="516" height="114" alt="" loading="lazy" /></div>
-<div class="partner-logo" aria-hidden="true"><img src="assets/img/partners/endless-smiles-foundation.webp" width="600" height="129" alt="" loading="lazy" /></div>
-<div class="partner-logo" aria-hidden="true"><img src="assets/img/partners/timbre-plus.webp" width="600" height="134" alt="" loading="lazy" /></div></div><div class="partner-set" aria-hidden="true"><div class="partner-logo"><img src="assets/img/partners/canadian-international-school.webp" width="516" height="114" alt="Canadian International School" loading="lazy" /></div>
-<div class="partner-logo"><img src="assets/img/partners/endless-smiles-foundation.webp" width="600" height="129" alt="Endless Smiles Foundation" loading="lazy" /></div>
-<div class="partner-logo"><img src="assets/img/partners/timbre-plus.webp" width="600" height="134" alt="Timbre+" loading="lazy" /></div>
-<div class="partner-logo" aria-hidden="true"><img src="assets/img/partners/canadian-international-school.webp" width="516" height="114" alt="" loading="lazy" /></div>
-<div class="partner-logo" aria-hidden="true"><img src="assets/img/partners/endless-smiles-foundation.webp" width="600" height="129" alt="" loading="lazy" /></div>
-<div class="partner-logo" aria-hidden="true"><img src="assets/img/partners/timbre-plus.webp" width="600" height="134" alt="" loading="lazy" /></div></div></div></div>
-      <div class="partner-controls"><button class="text-button" type="button" data-partner-pause aria-pressed="false">Pause logo animation</button></div>
+      <div class="partner-marquee" data-partner-marquee id="partnersTitleMarquee">
+        <div class="partner-track">
+          <div class="partner-set" role="list" aria-label="Our Partners">
+            <div class="partner-logo" role="listitem"><img src="assets/img/partners/canadian-international-school.webp" width="516" height="114" alt="Canadian International School" loading="lazy" decoding="async" /></div>
+            <div class="partner-logo partner-logo--maw" role="listitem"><img src="assets/img/partners/make-a-wish-singapore.webp" width="3383" height="944" alt="Make-A-Wish Singapore" loading="lazy" decoding="async" /></div>
+            <div class="partner-logo" role="listitem"><img src="assets/img/partners/endless-smiles-foundation.webp" width="600" height="129" alt="Endless Smiles Foundation" loading="lazy" decoding="async" /></div>
+            <div class="partner-logo" role="listitem"><img src="assets/img/partners/timbre-plus.webp" width="600" height="134" alt="Timbre+" loading="lazy" decoding="async" /></div>
+          </div>
+          <div class="partner-set" aria-hidden="true">
+            <div class="partner-logo" aria-hidden="true"><img src="assets/img/partners/canadian-international-school.webp" width="516" height="114" alt="" loading="lazy" decoding="async" /></div>
+            <div class="partner-logo partner-logo--maw" aria-hidden="true"><img src="assets/img/partners/make-a-wish-singapore.webp" width="3383" height="944" alt="" loading="lazy" decoding="async" /></div>
+            <div class="partner-logo" aria-hidden="true"><img src="assets/img/partners/endless-smiles-foundation.webp" width="600" height="129" alt="" loading="lazy" decoding="async" /></div>
+            <div class="partner-logo" aria-hidden="true"><img src="assets/img/partners/timbre-plus.webp" width="600" height="134" alt="" loading="lazy" decoding="async" /></div>
+          </div>
+        </div>
+      </div>
+      <div class="partner-controls"><button class="text-button" type="button" data-partner-pause aria-pressed="false" aria-controls="partnersTitleMarquee" aria-label="Pause Our Partners logo animation">Pause logo animation</button></div>
+    </div>
+  </section>
+
+  <section class="partners-section partners-section--past pad-y" aria-labelledby="pastPartnersTitle">
+    <div class="container">
+      <div class="section-head center"><span class="eyebrow">Past Collaborations</span><h2 id="pastPartnersTitle">Past Partner</h2><p>Partners who have supported our past performances and community events.</p></div>
+      <div class="partner-marquee" data-partner-marquee id="pastPartnersTitleMarquee">
+        <div class="partner-track">
+          <div class="partner-set" role="list" aria-label="Past Partner">
+            <div class="partner-logo partner-logo--infiniti" role="listitem"><img src="assets/img/partners/infiniti-jewels.webp" width="993" height="640" alt="Infiniti Jewellers" loading="lazy" decoding="async" /></div>
+            <div class="partner-logo partner-logo--moms" role="listitem"><img src="assets/img/partners/moms-daily.webp" width="448" height="448" alt="Moms Daily" loading="lazy" decoding="async" /></div>
+            <div class="partner-logo partner-logo--infiniti" aria-hidden="true"><img src="assets/img/partners/infiniti-jewels.webp" width="993" height="640" alt="" loading="lazy" decoding="async" /></div>
+            <div class="partner-logo partner-logo--moms" aria-hidden="true"><img src="assets/img/partners/moms-daily.webp" width="448" height="448" alt="" loading="lazy" decoding="async" /></div>
+            <div class="partner-logo partner-logo--infiniti" aria-hidden="true"><img src="assets/img/partners/infiniti-jewels.webp" width="993" height="640" alt="" loading="lazy" decoding="async" /></div>
+            <div class="partner-logo partner-logo--moms" aria-hidden="true"><img src="assets/img/partners/moms-daily.webp" width="448" height="448" alt="" loading="lazy" decoding="async" /></div>
+          </div>
+          <div class="partner-set" aria-hidden="true">
+            <div class="partner-logo partner-logo--infiniti" aria-hidden="true"><img src="assets/img/partners/infiniti-jewels.webp" width="993" height="640" alt="" loading="lazy" decoding="async" /></div>
+            <div class="partner-logo partner-logo--moms" aria-hidden="true"><img src="assets/img/partners/moms-daily.webp" width="448" height="448" alt="" loading="lazy" decoding="async" /></div>
+            <div class="partner-logo partner-logo--infiniti" aria-hidden="true"><img src="assets/img/partners/infiniti-jewels.webp" width="993" height="640" alt="" loading="lazy" decoding="async" /></div>
+            <div class="partner-logo partner-logo--moms" aria-hidden="true"><img src="assets/img/partners/moms-daily.webp" width="448" height="448" alt="" loading="lazy" decoding="async" /></div>
+            <div class="partner-logo partner-logo--infiniti" aria-hidden="true"><img src="assets/img/partners/infiniti-jewels.webp" width="993" height="640" alt="" loading="lazy" decoding="async" /></div>
+            <div class="partner-logo partner-logo--moms" aria-hidden="true"><img src="assets/img/partners/moms-daily.webp" width="448" height="448" alt="" loading="lazy" decoding="async" /></div>
+          </div>
+        </div>
+      </div>
+      <div class="partner-controls"><button class="text-button" type="button" data-partner-pause aria-pressed="false" aria-controls="pastPartnersTitleMarquee" aria-label="Pause Past Partner logo animation">Pause logo animation</button></div>
     </div>
   </section>
 
@@ -299,6 +331,6 @@
     </div>
   </footer>
 
-  <script src="js/main.js?v=20261213-1"></script>
+  <script src="js/main.js?v=20261213-2"></script>
 </body>
 </html>
