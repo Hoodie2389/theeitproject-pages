@@ -897,6 +897,39 @@ form legend { font-family: var(--font-display); font-size: 1.5rem; padding: 0 12
 .partner-controls { text-align: center; margin-top: 16px; }
 @keyframes partners-scroll { to { transform: translateX(-50%); } }
 
+/* ---- Partners directory --------------------------------------------- */
+.partner-page-hero { padding-top: calc(var(--nav-h) + 40px); padding-bottom: 36px; }
+.partner-page-hero h1 { margin-top: 14px; }
+.partner-directory { max-width: 1328px; padding-bottom: 64px; }
+.partner-group { padding-top: 48px; }
+.partner-group + .partner-group { margin-top: 48px; border-top: 1px solid var(--line); }
+.partner-group h2 { font-size: clamp(1.65rem, 3vw, 2.25rem); margin-bottom: 28px; }
+.partner-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; list-style: none; padding: 0; }
+.partner-group:first-child .partner-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.partner-card { display: flex; flex-direction: column; height: 100%; border: 1px solid var(--line); border-radius: 16px; background: var(--white); overflow: hidden; transition: border-color .2s, box-shadow .2s; }
+.partner-card:hover { border-color: var(--gold); box-shadow: var(--shadow-sm); }
+.partner-card:focus-visible { outline-offset: 3px; }
+.partner-card__artwork { display: grid; place-items: center; height: 232px; padding: 28px; }
+.partner-card__artwork img { width: auto; height: auto; max-width: min(100%, 240px); max-height: 116px; object-fit: contain; }
+/* Preserve the supplied square canvas and clear space around the MAW artwork. */
+.partner-card__artwork--maw { padding: 24px; }
+.partner-card__artwork--maw img { width: 180px; max-height: none; }
+.partner-card__artwork--moms img { max-height: 132px; }
+.partner-card__artwork--infiniti img { max-height: 152px; }
+.partner-card__artwork--ymm { margin: 16px 16px 0; height: 216px; border-radius: 10px; background: #102534; }
+.partner-card__artwork--bfa img { max-height: 176px; }
+.partner-card__name { display: block; padding: 16px 20px 20px; font-size: .94rem; font-weight: 500; text-align: center; color: var(--ink); }
+@media (max-width: 1280px) {
+  .partner-group:first-child .partner-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .partner-grid, .partner-group:first-child .partner-grid { grid-template-columns: 1fr; gap: 20px; }
+  .partner-group { padding-top: 36px; }
+  .partner-group + .partner-group { margin-top: 36px; }
+  .partner-card__artwork { height: 220px; }
+  .partner-card__artwork--ymm { height: 204px; }
+}
+
 /* ---- Past event cards and recaps ------------------------------------- */
 .archive-hero { background: var(--cream-2); padding: calc(var(--nav-h) + 64px) 0 64px; }
 .archive-hero h1 { margin-top: 18px; max-width: 1000px; font-size: clamp(2.5rem, 5vw, 4.1rem); }
