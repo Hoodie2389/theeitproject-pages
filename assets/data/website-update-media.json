@@ -659,5 +659,82 @@
     "height": 300,
     "source_url": "https://drive.google.com/file/d/1L24ysxlGD3u6vskmzqbMvffK4nEafB5e/view",
     "partner_status": "community"
+  },
+  {
+    "group": "banner",
+    "role": "banner",
+    "src": "assets/img/carousel/banner-01-reformatted.webp",
+    "width": 1800,
+    "height": 600,
+    "source_url": "https://drive.google.com/file/d/1NiZNDCVgGFMWzsTI9TEWNYVZoOdC0dTl/view",
+    "source_folder": "https://drive.google.com/drive/folders/1-K9WAmTB271bOhvgmQTluN9rjaL3uOEy",
+    "source_filename": "1.png",
+    "carousel_order": 1
+  },
+  {
+    "group": "banner",
+    "role": "banner",
+    "src": "assets/img/carousel/banner-03-reformatted.webp",
+    "width": 1800,
+    "height": 600,
+    "source_url": "https://drive.google.com/file/d/1T60Oa8GAgzr7JM3Rv-bAjJ8AZFOgpqTg/view",
+    "source_folder": "https://drive.google.com/drive/folders/1-K9WAmTB271bOhvgmQTluN9rjaL3uOEy",
+    "source_filename": "3.png",
+    "carousel_order": 2
+  },
+  {
+    "group": "banner",
+    "role": "banner",
+    "src": "assets/img/carousel/banner-07-reformatted.webp",
+    "width": 1800,
+    "height": 600,
+    "source_url": "https://drive.google.com/file/d/1QQ2rHyJNlxNkcL6mRz8gx-Zq8hfn-577/view",
+    "source_folder": "https://drive.google.com/drive/folders/1-K9WAmTB271bOhvgmQTluN9rjaL3uOEy",
+    "source_filename": "7.png",
+    "carousel_order": 3
+  },
+  {
+    "group": "banner",
+    "role": "banner",
+    "src": "assets/img/carousel/banner-04-reformatted.webp",
+    "width": 1800,
+    "height": 600,
+    "source_url": "https://drive.google.com/file/d/1enhfKVpKTHRMsEJROCzzjHZ84zD2LzlW/view",
+    "source_folder": "https://drive.google.com/drive/folders/1-K9WAmTB271bOhvgmQTluN9rjaL3uOEy",
+    "source_filename": "4.png",
+    "carousel_order": 4
+  },
+  {
+    "group": "banner",
+    "role": "banner",
+    "src": "assets/img/carousel/banner-02-reformatted.webp",
+    "width": 1800,
+    "height": 600,
+    "source_url": "https://drive.google.com/file/d/1EpZAKnORQTDN_Ttye4Xo8hf9J_13nwx0/view",
+    "source_folder": "https://drive.google.com/drive/folders/1-K9WAmTB271bOhvgmQTluN9rjaL3uOEy",
+    "source_filename": "2.png",
+    "carousel_order": 5
+  },
+  {
+    "group": "banner",
+    "role": "banner",
+    "src": "assets/img/carousel/banner-05-reformatted.webp",
+    "width": 1800,
+    "height": 600,
+    "source_url": "https://drive.google.com/file/d/1d1KH1DOTLI7Icof1dvJJRpdDkm0q6nf-/view",
+    "source_folder": "https://drive.google.com/drive/folders/1-K9WAmTB271bOhvgmQTluN9rjaL3uOEy",
+    "source_filename": "5.png",
+    "carousel_order": 6
+  },
+  {
+    "group": "banner",
+    "role": "banner",
+    "src": "assets/img/carousel/banner-06-reformatted.webp",
+    "width": 1800,
+    "height": 600,
+    "source_url": "https://drive.google.com/file/d/1zyA08_rxeb0TYFaOGOXqWkksuq9q1dXn/view",
+    "source_folder": "https://drive.google.com/drive/folders/1-K9WAmTB271bOhvgmQTluN9rjaL3uOEy",
+    "source_filename": "6.png",
+    "carousel_order": 7
   }
 ]
