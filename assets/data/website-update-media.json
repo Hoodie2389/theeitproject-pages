@@ -623,5 +623,41 @@
     "width": 1800,
     "height": 615,
     "source": "Supplied by owner on 2026-12-13"
+  },
+  {
+    "group": "partners",
+    "role": "partner-logo",
+    "src": "assets/img/partners/beerfest-asia.webp",
+    "width": 374,
+    "height": 280,
+    "source_url": "https://drive.google.com/file/d/1uPowuXrgqtkaLFEI6P9LsxzXo_z7n4yS/view",
+    "partner_status": "community"
+  },
+  {
+    "group": "partners",
+    "role": "partner-logo",
+    "src": "assets/img/partners/infiniti-jewellers.webp",
+    "width": 1000,
+    "height": 700,
+    "source_url": "https://drive.google.com/file/d/1lSsTnboVh7eWPwEOlCHcO4HwyWjQfMNh/view",
+    "partner_status": "past"
+  },
+  {
+    "group": "partners",
+    "role": "partner-logo",
+    "src": "assets/img/partners/make-a-wish-singapore-square.webp",
+    "width": 1000,
+    "height": 1000,
+    "source_url": "https://drive.google.com/file/d/1nz0st-g48gBmhLga1_nH5LIX4uVIbGg2/view",
+    "partner_status": "current"
+  },
+  {
+    "group": "partners",
+    "role": "partner-logo",
+    "src": "assets/img/partners/youth-music-matters.webp",
+    "width": 1000,
+    "height": 300,
+    "source_url": "https://drive.google.com/file/d/1L24ysxlGD3u6vskmzqbMvffK4nEafB5e/view",
+    "partner_status": "community"
   }
 ]
