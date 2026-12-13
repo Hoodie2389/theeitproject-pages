@@ -72,7 +72,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
   <link rel="preload" as="image" href="assets/img/carousel/banner-01-reformatted.webp" />
-  <link rel="stylesheet" href="css/style.css?v=20261213-6" />
+  <link rel="stylesheet" href="css/style.css?v=20261213-7" />
 </head>
 <body>
   <a class="skip-link" href="#mainContent">Skip to content</a>
@@ -211,25 +211,37 @@
     </div>
   </section>
 
-  <!-- ===================== VISION ===================== -->
-  <section class="vision-section pad-y">
+  <!-- ===================== THE EIT PLEDGE ===================== -->
+  <section class="vision-section pad-y" aria-labelledby="pledgeTitle">
     <div class="container vision-grid">
       <div class="vision-intro reveal">
-        <h2>Numbers:</h2>
+        <h2 id="pledgeTitle">The EIT Pledge</h2>
       </div>
-      <div class="vision-points">
-        <article class="vision-point reveal" data-delay="1">
-          <span class="impact-number">20+</span>
-          <h3>Upcoming concerts</h3>
-        </article>
-        <article class="vision-point reveal" data-delay="2">
-          <span class="impact-number">400+</span>
-          <h3>Musicians to be empowered</h3>
-        </article>
-        <article class="vision-point reveal" data-delay="3">
-          <span class="impact-number">8,000+</span>
-          <h3>Audience members to be inspired</h3>
-        </article>
+      <div class="pledge-rows">
+        <div class="vision-points vision-points--achieved">
+          <article class="vision-point">
+            <span class="impact-number" data-count-to="100">100</span>
+            <h3>Musicians empowered</h3>
+          </article>
+          <article class="vision-point">
+            <span class="impact-number" data-count-to="5000">5,000</span>
+            <h3>Audience members inspired</h3>
+          </article>
+        </div>
+        <div class="vision-points">
+          <article class="vision-point">
+            <span class="impact-number" data-count-to="20">20+</span>
+            <h3>Upcoming concerts</h3>
+          </article>
+          <article class="vision-point">
+            <span class="impact-number" data-count-to="400">400+</span>
+            <h3>Musicians to be empowered</h3>
+          </article>
+          <article class="vision-point">
+            <span class="impact-number" data-count-to="8000">8,000+</span>
+            <h3>Audience members to be inspired</h3>
+          </article>
+        </div>
       </div>
     </div>
   </section>
@@ -321,6 +333,6 @@
     </div>
   </footer>
 
-  <script src="js/main.js?v=20261213-6"></script>
+  <script src="js/main.js?v=20261213-7"></script>
 </body>
 </html>

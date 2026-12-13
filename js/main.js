@@ -248,6 +248,73 @@
     });
   }
 
+  /* ---- Pledge figures: count up once with rolling odometer digits ------ */
+  var counters = Array.from(document.querySelectorAll('[data-count-to]'));
+  var counterMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  var animateCounter = function (counter) {
+    if (counterMotion.matches) return;
+    var target = Number(counter.getAttribute('data-count-to'));
+    var finalText = counter.textContent.trim();
+    var accessibleNumber = document.createElement('span');
+    accessibleNumber.className = 'visually-hidden';
+    accessibleNumber.textContent = finalText;
+    var visual = document.createElement('span');
+    visual.className = 'odometer';
+    visual.setAttribute('aria-hidden', 'true');
+    var places = finalText.replace(/\D/g, '').length;
+    var reels = [];
+    Array.from(finalText).forEach(function (character) {
+      if (!/\d/.test(character)) {
+        var symbol = document.createElement('span');
+        symbol.textContent = character;
+        visual.appendChild(symbol);
+        return;
+      }
+      places -= 1;
+      var digit = document.createElement('span');
+      digit.className = 'odometer-digit';
+      var track = document.createElement('span');
+      track.className = 'odometer-track';
+      // The final zero makes the wrap from 9 to 0 visually continuous.
+      for (var n = 0; n <= 10; n += 1) {
+        var number = document.createElement('span');
+        number.textContent = String(n % 10);
+        track.appendChild(number);
+      }
+      digit.appendChild(track);
+      visual.appendChild(digit);
+      reels.push({ track: track, place: Math.pow(10, places) });
+    });
+    counter.replaceChildren(accessibleNumber, visual);
+    var started;
+    var render = function (value) {
+      reels.forEach(function (reel) {
+        var position = (value / reel.place) % 10;
+        reel.track.style.transform = 'translateY(-' + (position * 1.1) + 'em)';
+      });
+    };
+    var tick = function (now) {
+      if (started === undefined) started = now;
+      var progress = Math.min((now - started) / 2200, 1);
+      if (counterMotion.matches) progress = 1;
+      render(target * (1 - Math.pow(1 - progress, 3)));
+      if (progress < 1) window.requestAnimationFrame(tick);
+    };
+    render(0);
+    window.requestAnimationFrame(tick);
+  };
+  if (counters.length && 'IntersectionObserver' in window) {
+    var counterObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          counterObserver.unobserve(entry.target);
+          animateCounter(entry.target);
+        }
+      });
+    }, { threshold: .5 });
+    counters.forEach(function (counter) { counterObserver.observe(counter); });
+  }
+
   /* ---- Scroll reveal --------------------------------------------------- */
   var revealEls = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window) {
