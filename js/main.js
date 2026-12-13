@@ -186,21 +186,6 @@
     syncNav();
   }
 
-  /* ---- Partner logo animation ---------------------------------------- */
-  document.querySelectorAll('[data-partner-marquee]').forEach(function (partnerMarquee) {
-    var partnerSection = partnerMarquee.closest('.partners-section');
-    var partnerPause = partnerSection.querySelector('[data-partner-pause]');
-    if (!partnerPause) return;
-    var partnerTitle = partnerSection.querySelector('h2').textContent;
-    partnerPause.addEventListener('click', function () {
-      var paused = partnerMarquee.getAttribute('data-paused') !== 'true';
-      partnerMarquee.setAttribute('data-paused', String(paused));
-      partnerPause.setAttribute('aria-pressed', String(paused));
-      partnerPause.textContent = paused ? 'Play logo animation' : 'Pause logo animation';
-      partnerPause.setAttribute('aria-label', (paused ? 'Play ' : 'Pause ') + partnerTitle + ' logo animation');
-    });
-  });
-
   /* ---- Photo galleries: original links remain the no-JS fallback ------ */
   var galleryLinks = Array.from(document.querySelectorAll('[data-gallery-photo]'));
   if (galleryLinks.length && typeof HTMLDialogElement !== 'undefined') {
