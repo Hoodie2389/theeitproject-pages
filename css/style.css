@@ -555,6 +555,7 @@ section { position: relative; }
 
 /* ---- EIT stories ------------------------------------------------------ */
 .stories-section { background: var(--white); }
+#storiesTitle { scroll-margin-top: calc(var(--nav-h) + 56px); }
 .stories-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
