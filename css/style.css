@@ -539,7 +539,7 @@ section { position: relative; }
 .vision-points { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .pledge-rows { display: grid; gap: 26px; min-width: 0; }
 .pledge-row-label { margin-bottom: 12px; font-size: .68rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); }
-.vision-points--achieved { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.vision-points--achieved { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .vision-points--achieved { gap: 18px; }
 .vision-points--achieved .vision-point { padding: 22px 24px; background: rgba(255,255,255,.84); border: 1px solid rgba(177,138,69,.22); border-top: 3px solid var(--gold); border-radius: 16px; box-shadow: 0 12px 32px -28px rgba(0,70,127,.35); }
 .vision-points--achieved .vision-point > .impact-number { color: var(--ink); }
