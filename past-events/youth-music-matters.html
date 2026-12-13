@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../css/style.css?v=20261213-4" />
+  <link rel="stylesheet" href="../css/style.css?v=20261213-5" />
 </head>
 <body>
   <a class="skip-link" href="#mainContent">Skip to content</a>
@@ -43,18 +43,30 @@
           <li><a href="../initiatives.html">Initiatives</a></li>
           <li><a href="../past-events.html" class="active" aria-current="page">Past Events</a></li>
           <li><a href="../partners.html">Partners</a></li>
-          <li><a href="../contact.html">Get Involved &amp; Contact Us</a></li>
+          <li><a href="../contact.html">Contact Us</a></li>
           <li class="nav-mobile-actions">
-            <a href="../support.html" class="btn btn-gold">Support</a>
-            <a href="../contact.html#contactForm" class="btn btn-light" data-form-link="volunteer">Volunteer</a>
-            <a href="https://forms.gle/G4bZfHHUvCMJZfmv5" class="btn btn-primary" data-form-link="member" target="_blank" rel="noopener">Be a Member</a>
+            <div class="support-menu" data-support-menu>
+              <button class="btn btn-gold support-toggle" type="button" data-support-toggle aria-expanded="false" aria-controls="supportMenuMobile">Support <span aria-hidden="true">▾</span></button>
+              <div class="support-menu__links" id="supportMenuMobile" hidden>
+                <a href="https://forms.gle/zBF5Jkms2qKqgCET8" data-form-link="sponsor" target="_blank" rel="noopener">Be An EIT Sponsor</a>
+                <a href="https://forms.gle/9QsWackvrFsB1U7w6" data-form-link="partner" target="_blank" rel="noopener">Be An EIT Partner</a>
+              </div>
+            </div>
+
+            <a href="../be-a-member.html" class="btn btn-primary">Be a Member</a>
           </li>
         </ul>
       </nav>
       <div class="header-actions" aria-label="Get involved">
-        <a href="../support.html" class="btn btn-gold">Support</a>
-        <a href="../contact.html#contactForm" class="btn btn-light" data-form-link="volunteer">Volunteer</a>
-        <a href="https://forms.gle/G4bZfHHUvCMJZfmv5" class="btn btn-primary" data-form-link="member" target="_blank" rel="noopener">Be a Member</a>
+        <div class="support-menu" data-support-menu>
+          <button class="btn btn-gold support-toggle" type="button" data-support-toggle aria-expanded="false" aria-controls="supportMenuDesktop">Support <span aria-hidden="true">▾</span></button>
+          <div class="support-menu__links" id="supportMenuDesktop" hidden>
+            <a href="https://forms.gle/zBF5Jkms2qKqgCET8" data-form-link="sponsor" target="_blank" rel="noopener">Be An EIT Sponsor</a>
+            <a href="https://forms.gle/9QsWackvrFsB1U7w6" data-form-link="partner" target="_blank" rel="noopener">Be An EIT Partner</a>
+          </div>
+        </div>
+
+        <a href="../be-a-member.html" class="btn btn-primary">Be a Member</a>
       </div>
       <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
         <span></span><span></span><span></span>
@@ -84,7 +96,7 @@
     <section class="recap-story pad-y"><div class="container event-page__inner">
       <span class="eyebrow">The Story</span><h2>Music, moments &amp; community</h2>
         <p>Youth Music Matters is the Live band competition spotlighting Singapore’s next generation of musician where the winner gets to perform at the F1 Grand Prix. The EIT Project is the official community partner to this coveted competition to groom and cultivate our home-grown talent, connecting young bands to big opportunities like this. It celebrates youth talent, creativity, and culture.</p>
-      <div class="event-cta"><a href="../past-events.html" class="btn btn-ghost">Explore more past events</a><a href="../contact.html" class="btn btn-primary">Get involved</a></div>
+      <div class="event-cta"><a href="../past-events.html" class="btn btn-ghost">Explore more past events</a><a href="../be-a-member.html" class="btn btn-primary">Get involved</a></div>
     </div></section>
   </main>
   <footer class="site-footer">
@@ -102,7 +114,7 @@
         <a href="../past-events.html">Past Events</a>
         <a href="../partners.html">Partners</a>
         <a href="../support.html">Support</a>
-        <a href="../contact.html">Get Involved &amp; Contact Us</a>
+        <a href="../contact.html">Contact Us</a>
       </div>
       <div class="footer-col">
         <h4>Connect</h4>
@@ -123,6 +135,6 @@
       <span>The EIT Project · Singapore</span>
     </div>
   </footer>
-  <script src="../js/main.js?v=20261213-4"></script>
+  <script src="../js/main.js?v=20261213-5"></script>
 </body>
 </html>

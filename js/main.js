@@ -22,8 +22,11 @@
   /* ---- External application form destinations ------------------------ */
   /* Central destinations keep application links consistent site-wide. */
   var formLinks = {
-    member: 'https://forms.gle/G4bZfHHUvCMJZfmv5',
-    volunteer: 'https://forms.gle/spj6wqDWkSCzgVMh8'
+    member: 'https://forms.gle/tVJ1k4aBRcqMKHpt5',
+    artist: 'https://forms.gle/G4bZfHHUvCMJZfmv5',
+    ambassador: 'https://forms.gle/spj6wqDWkSCzgVMh8',
+    sponsor: 'https://forms.gle/zBF5Jkms2qKqgCET8',
+    partner: 'https://forms.gle/9QsWackvrFsB1U7w6'
   };
   document.querySelectorAll('[data-form-link]').forEach(function (link) {
     var destination = formLinks[link.getAttribute('data-form-link')];
@@ -33,6 +36,64 @@
     link.rel = 'noopener';
   });
 
+  /* ---- Support dropdown: hover, keyboard and touch -------------------- */
+  var supportMenus = Array.from(document.querySelectorAll('[data-support-menu]'));
+  var closeSupportMenus = function () {
+    supportMenus.forEach(function (menu) {
+      menu.querySelector('[data-support-toggle]').setAttribute('aria-expanded', 'false');
+      menu.querySelector('.support-menu__links').hidden = true;
+    });
+  };
+  supportMenus.forEach(function (menu) {
+    var toggle = menu.querySelector('[data-support-toggle]');
+    var links = menu.querySelector('.support-menu__links');
+    var openMenu = function () {
+      closeSupportMenus();
+      toggle.setAttribute('aria-expanded', 'true');
+      links.hidden = false;
+    };
+    toggle.addEventListener('click', function (event) {
+      if (event.detail > 0 && window.matchMedia('(hover: hover)').matches) {
+        openMenu();
+        return;
+      }
+      if (toggle.getAttribute('aria-expanded') === 'true') closeSupportMenus();
+      else openMenu();
+    });
+    menu.addEventListener('mouseenter', function () {
+      if (window.matchMedia('(hover: hover)').matches) openMenu();
+    });
+    menu.addEventListener('mouseleave', function () {
+      if (!menu.contains(document.activeElement)) closeSupportMenus();
+    });
+    menu.addEventListener('focusout', function () {
+      window.setTimeout(function () {
+        if (!menu.contains(document.activeElement)) closeSupportMenus();
+      }, 0);
+    });
+  });
+  document.addEventListener('click', function (event) {
+    if (!supportMenus.some(function (menu) { return menu.contains(event.target); })) closeSupportMenus();
+  });
+  document.addEventListener('keydown', function (event) {
+    var openMenu = supportMenus.find(function (menu) {
+      return menu.querySelector('[data-support-toggle]').getAttribute('aria-expanded') === 'true';
+    });
+    if (event.key === 'Escape' && openMenu) {
+      event.preventDefault();
+      openMenu.querySelector('[data-support-toggle]').focus();
+      closeSupportMenus();
+    }
+    if (event.key === 'ArrowDown' && event.target.matches('[data-support-toggle]')) {
+      event.preventDefault();
+      closeSupportMenus();
+      event.target.setAttribute('aria-expanded', 'true');
+      var links = event.target.nextElementSibling;
+      links.hidden = false;
+      links.querySelector('a').focus();
+    }
+  });
+
   /* ---- Homepage hero carousel ---------------------------------------- */
   var carousel = document.getElementById('heroCarousel');
   if (carousel) {
@@ -40,7 +101,6 @@
     var dots = Array.from(document.querySelectorAll('[data-carousel-dot]'));
     var previous = document.querySelector('[data-carousel-prev]');
     var next = document.querySelector('[data-carousel-next]');
-    var motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
     var currentSlide = 0;
     var carouselTimer;
 
@@ -62,15 +122,16 @@
     var stopCarousel = function () { window.clearInterval(carouselTimer); };
     var startCarousel = function () {
       stopCarousel();
-      if (motionPreference.matches || document.hidden || slides.length < 2) return;
-      carouselTimer = window.setInterval(function () { showSlide(currentSlide + 1); }, 5000);
+      if (document.hidden || slides.length < 2) return;
+      // Reduced-motion CSS removes transitions; pictures still advance automatically.
+      carouselTimer = window.setInterval(function () { showSlide(currentSlide + 1); }, 3500);
     };
     if (previous) previous.addEventListener('click', function () { showSlide(currentSlide - 1); startCarousel(); });
     if (next) next.addEventListener('click', function () { showSlide(currentSlide + 1); startCarousel(); });
     dots.forEach(function (dot) {
       dot.addEventListener('click', function () { showSlide(Number(dot.getAttribute('data-carousel-dot'))); startCarousel(); });
     });
-    motionPreference.addEventListener('change', startCarousel);
+    window.addEventListener('pageshow', startCarousel);
     document.addEventListener('visibilitychange', function () {
       if (document.hidden) stopCarousel(); else startCarousel();
     });
@@ -85,6 +146,7 @@
     var mobileNav = window.matchMedia('(max-width: 1080px)');
     var previousOverflow = '';
     var closeNav = function (restoreFocus) {
+      closeSupportMenus();
       var wasOpen = navLinks.classList.contains('open');
       navLinks.classList.remove('open');
       hamburger.classList.remove('open');
@@ -107,9 +169,12 @@
       link.addEventListener('click', function () { closeNav(false); });
     });
     document.addEventListener('keydown', function (e) {
+      if (e.defaultPrevented) return;
       if (e.key === 'Escape') closeNav(true);
       if (e.key === 'Tab' && navLinks.classList.contains('open')) {
-        var items = Array.from(navLinks.querySelectorAll('a')).concat(hamburger);
+        var items = Array.from(navLinks.querySelectorAll('a, button')).filter(function (item) {
+          return item.getClientRects().length > 0;
+        }).concat(hamburger);
         var first = items[0];
         var last = items[items.length - 1];
         if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
