@@ -521,19 +521,28 @@ section { position: relative; }
 .pillar p { max-width: 290px; margin-inline: auto; font-size: .98rem; }
 
 /* ---- Vision ----------------------------------------------------------- */
-.vision-section { background: var(--cream-2); }
+.vision-section {
+  background: radial-gradient(ellipse at 8% 90%, rgba(215,183,109,.14), transparent 48%), linear-gradient(120deg, #edf4fb, #f6f9fc);
+  border-block: 1px solid var(--line-soft);
+}
 .vision-grid {
   display: grid;
   grid-template-columns: minmax(240px, .8fr) 2.2fr;
   gap: clamp(32px, 4vw, 56px);
   align-items: start;
 }
-.vision-intro h2 { margin: 18px 0 16px; }
-.vision-intro p { font-size: 1.05rem; }
-.vision-points { display: grid; grid-template-columns: repeat(3, 1fr); }
-.pledge-rows { display: grid; gap: 32px; min-width: 0; }
+.vision-intro h2 { margin: 14px 0 18px; font-style: italic; }
+.vision-intro p { font-size: .98rem; line-height: 1.8; max-width: 440px; }
+.pledge-staff { position: relative; width: 120px; height: 33px; margin-top: 26px; background: repeating-linear-gradient(to bottom, transparent 0 7px, rgba(177,138,69,.2) 7px 8px); }
+.pledge-staff::before { content: ""; position: absolute; width: 9px; height: 7px; left: 26px; bottom: 4px; border-radius: 50%; background: var(--gold); box-shadow: 42px -8px 0 var(--gold); transform: rotate(-12deg); }
+.pledge-staff::after { content: ""; position: absolute; left: 33px; bottom: 7px; height: 23px; border-left: 1.5px solid var(--gold); box-shadow: 42px -8px 0 -.1px var(--gold); }
+.vision-points { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.pledge-rows { display: grid; gap: 26px; min-width: 0; }
+.pledge-row-label { margin-bottom: 12px; font-size: .68rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); }
 .vision-points--achieved { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.pledge-rows > .vision-points + .vision-points { border-top: 1px solid var(--line); padding-top: 32px; }
+.vision-points--achieved { gap: 18px; }
+.vision-points--achieved .vision-point { padding: 22px 24px; background: rgba(255,255,255,.84); border: 1px solid rgba(177,138,69,.22); border-top: 3px solid var(--gold); border-radius: 16px; box-shadow: 0 12px 32px -28px rgba(0,70,127,.35); }
+.vision-points--achieved .vision-point > .impact-number { color: var(--ink); }
 .vision-point { padding: 14px 20px 20px; border-left: 1px solid rgba(124,95,50,.35); min-width: 0; }
 .vision-point > span {
   display: block;
@@ -544,7 +553,7 @@ section { position: relative; }
   text-transform: uppercase;
   margin-bottom: 12px;
 }
-.vision-point h3 { font-size: 1.35rem; margin-bottom: 10px; }
+.vision-point h3 { font-family: var(--font-body); font-size: .96rem; font-weight: 500; line-height: 1.5; color: var(--ink-soft); margin-bottom: 0; }
 .vision-point p { font-size: .96rem; }
 .vision-point > .impact-number {
   font-family: var(--font-display);
@@ -564,6 +573,12 @@ section { position: relative; }
 .odometer-track > span { display: block; height: 1.1em; line-height: 1.1; text-align: center; }
 @media (max-width: 1100px) {
   .vision-grid { grid-template-columns: 1fr; gap: 32px; }
+  .vision-intro p { max-width: 640px; }
+}
+@media (max-width: 760px) {
+  .vision-intro p { margin-inline: auto; }
+  .pledge-staff { margin-inline: auto; }
+  .pledge-row-label { text-align: center; }
 }
 
 /* ---- EIT stories ------------------------------------------------------ */
