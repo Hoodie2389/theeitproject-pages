@@ -292,15 +292,17 @@ section { position: relative; }
 .hero--carousel {
   display: block;
   min-height: 0;
-  padding: calc(var(--nav-h) + 22px) clamp(16px, 3vw, 40px) 24px;
+  padding: calc(var(--nav-h) + 14px) clamp(16px, 3vw, 40px) 0;
   background: var(--cream);
   overflow: visible;
 }
-.carousel-shell { width: min(100%, 1320px); margin-inline: auto; }
+.carousel-shell { position: relative; width: min(100%, 1320px); margin-inline: auto; }
 .hero--carousel .hero-carousel {
   position: relative;
   inset: auto;
-  aspect-ratio: 688 / 291;
+  width: 100%;
+  aspect-ratio: 3 / 1;
+  max-height: 43svh;
   z-index: 0;
   border: 1px solid rgba(156,121,69,.32);
   border-radius: 16px;
@@ -325,11 +327,11 @@ section { position: relative; }
   position: absolute;
   inset: 0;
   opacity: 0;
-  transform: scale(1.025);
-  transition: opacity .8s var(--ease), transform 5.5s ease-out;
+  transform: translateX(100%);
   overflow: hidden;
 }
-.hero-slide.is-active { opacity: 1; transform: scale(1); }
+.hero-slide.is-active { opacity: 1; transform: translateX(0); z-index: 1; transition: transform .85s var(--ease); }
+.hero-slide.is-previous { opacity: 1; transform: translateX(-100%); transition: transform .85s var(--ease); }
 .hero-slide::before {
   content: "";
   position: absolute;
@@ -385,10 +387,16 @@ section { position: relative; }
   gap: 14px;
 }
 .hero--carousel .carousel-controls {
-  position: static;
+  position: absolute;
+  left: auto;
+  right: 12px;
+  bottom: 12px;
   transform: none;
   justify-content: center;
-  margin-top: 16px;
+  gap: 10px;
+  padding: 5px 8px;
+  border-radius: 999px;
+  background: rgba(255,255,255,.94);
 }
 .hero--carousel .carousel-arrow {
   border-color: rgba(124,95,50,.4);
@@ -428,13 +436,13 @@ section { position: relative; }
 /* ---- Member journey --------------------------------------------------- */
 .journey-section {
   background: var(--white);
-  padding-block: clamp(64px, 9vw, 104px);
+  padding-block: 14px 36px;
   border-bottom: 1px solid var(--line-soft);
 }
-.journey-inner { max-width: 780px; text-align: center; }
+.journey-inner { max-width: 1140px; text-align: center; }
 .journey-inner .eyebrow { justify-content: center; }
-.journey-inner h2 { margin: 16px 0 14px; }
-.journey-inner p { max-width: 650px; margin: 0 auto 28px; font-size: 1.06rem; }
+.journey-inner h2 { margin: 0 0 10px; font-size: clamp(1.4rem, 3.1vw, 2.7rem); }
+.journey-inner p { max-width: 850px; margin: 0 auto 18px; font-size: 1rem; }
 .journey-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
 
 .scroll-cue {
@@ -861,12 +869,11 @@ form legend { font-family: var(--font-display); font-size: 1.5rem; padding: 0 12
 .site-header .logo { flex-shrink: 0; }
 .site-header .nav-links > li { white-space: nowrap; }
 .form-title { margin-bottom: 24px; }
-.carousel-toggle, .text-button {
+.text-button {
   border: 0; background: transparent; color: var(--ink-soft);
   font: inherit; font-size: .8rem; cursor: pointer;
   text-decoration: underline; text-underline-offset: 4px; padding: 8px;
 }
-.carousel-toggle { min-width: 116px; }
 .hero-slide--graphic .hero-slide__image { object-fit: contain; }
 
 /* ---- Partner logos ---------------------------------------------------- */
@@ -954,12 +961,13 @@ form legend { font-family: var(--font-display); font-size: 1.5rem; padding: 0 12
   .partner-logo--maw img { width: 160px; max-height: none; }
   .partner-logo--moms img { width: 100px; max-height: 100px; }
   .partner-logo--infiniti img { width: 150px; max-height: 100px; }
-  .hero--carousel .carousel-controls { flex-wrap: wrap; column-gap: 12px; row-gap: 4px; }
-  .carousel-toggle { flex-basis: 100%; }
+  .hero--carousel .carousel-controls { right: 8px; bottom: 8px; gap: 8px; padding: 4px 6px; }
+  .hero--carousel .carousel-dots { gap: 6px; }
+  .hero--carousel .carousel-arrow { width: 30px; height: 30px; }
   .photo-viewer { width: calc(100vw - 16px); padding: 12px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .carousel-toggle, .partner-controls { display: none; }
+  .partner-controls { display: none; }
   .partner-marquee { overflow: visible; }
   .partner-track { width: auto; }
   .partner-set { flex-wrap: wrap; justify-content: center; gap: 32px; padding: 0; width: 100%; }
@@ -1081,15 +1089,10 @@ form legend { font-family: var(--font-display); font-size: 1.5rem; padding: 0 12
     padding: var(--nav-h) 0 0;
   }
   .hero--carousel .hero-carousel {
-    aspect-ratio: 688 / 291;
+    aspect-ratio: 3 / 1;
     border: 0;
     border-radius: 0;
     box-shadow: none;
-  }
-  .hero--carousel .carousel-controls {
-    margin-top: 0;
-    padding: 14px 16px 18px;
-    background: var(--cream);
   }
   .vision-intro { text-align: center; }
   .vision-intro .eyebrow { justify-content: center; }

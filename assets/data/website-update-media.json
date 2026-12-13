@@ -599,5 +599,29 @@
     "height": 640,
     "source": "Artwork supplied by The EIT Project on 2026-12-13",
     "partner_status": "past"
+  },
+  {
+    "group": "banner",
+    "role": "banner",
+    "src": "assets/img/carousel/concert-audience-and-performers.webp",
+    "width": 1800,
+    "height": 708,
+    "source": "Supplied by owner on 2026-12-13"
+  },
+  {
+    "group": "banner",
+    "role": "banner",
+    "src": "assets/img/carousel/youth-music-matters-collage.webp",
+    "width": 1800,
+    "height": 654,
+    "source": "Supplied by owner on 2026-12-13"
+  },
+  {
+    "group": "banner",
+    "role": "banner",
+    "src": "assets/img/carousel/next-wave-performance-collage.webp",
+    "width": 1800,
+    "height": 615,
+    "source": "Supplied by owner on 2026-12-13"
   }
 ]
