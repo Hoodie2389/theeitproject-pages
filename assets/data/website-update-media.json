@@ -736,5 +736,101 @@
     "source_folder": "https://drive.google.com/drive/folders/1-K9WAmTB271bOhvgmQTluN9rjaL3uOEy",
     "source_filename": "6.png",
     "carousel_order": 7
+  },
+  {
+    "group": "artists",
+    "role": "portrait",
+    "src": "assets/img/artists/kemi-tan.webp",
+    "width": 1032,
+    "height": 1400,
+    "source_url": "https://docs.google.com/spreadsheets/d/1M49ic2p4hFMUIMmhCYIGbgzC5TWS_zh1FWciZAO-cCY/edit?gid=0"
+  },
+  {
+    "group": "artists",
+    "role": "photo",
+    "src": "assets/img/artists/windfall.webp",
+    "width": 1400,
+    "height": 659,
+    "source_url": "https://docs.google.com/spreadsheets/d/1M49ic2p4hFMUIMmhCYIGbgzC5TWS_zh1FWciZAO-cCY/edit?gid=0"
+  },
+  {
+    "group": "artists",
+    "role": "photo",
+    "src": "assets/img/artists/lefthook.webp",
+    "width": 606,
+    "height": 502,
+    "source_url": "https://docs.google.com/spreadsheets/d/1M49ic2p4hFMUIMmhCYIGbgzC5TWS_zh1FWciZAO-cCY/edit?gid=0"
+  },
+  {
+    "group": "artists",
+    "role": "photo",
+    "src": "assets/img/artists/dead-static.webp",
+    "width": 1400,
+    "height": 997,
+    "source_url": "https://docs.google.com/spreadsheets/d/1M49ic2p4hFMUIMmhCYIGbgzC5TWS_zh1FWciZAO-cCY/edit?gid=0"
+  },
+  {
+    "group": "artists",
+    "role": "photo",
+    "src": "assets/img/artists/apex.webp",
+    "width": 1400,
+    "height": 1055,
+    "source_url": "https://docs.google.com/spreadsheets/d/1M49ic2p4hFMUIMmhCYIGbgzC5TWS_zh1FWciZAO-cCY/edit?gid=0"
+  },
+  {
+    "group": "artists",
+    "role": "photo",
+    "src": "assets/img/artists/fots.webp",
+    "width": 1400,
+    "height": 938,
+    "source_url": "https://docs.google.com/spreadsheets/d/1M49ic2p4hFMUIMmhCYIGbgzC5TWS_zh1FWciZAO-cCY/edit?gid=0"
+  },
+  {
+    "group": "artists",
+    "role": "portrait",
+    "src": "assets/img/artists/andy.webp",
+    "width": 992,
+    "height": 1314,
+    "source_url": "https://docs.google.com/spreadsheets/d/1M49ic2p4hFMUIMmhCYIGbgzC5TWS_zh1FWciZAO-cCY/edit?gid=0"
+  },
+  {
+    "group": "artists",
+    "role": "portrait",
+    "src": "assets/img/artists/haruzo.webp",
+    "width": 1400,
+    "height": 1044,
+    "source_url": "https://docs.google.com/spreadsheets/d/1M49ic2p4hFMUIMmhCYIGbgzC5TWS_zh1FWciZAO-cCY/edit?gid=0"
+  },
+  {
+    "group": "artists",
+    "role": "portrait",
+    "src": "assets/img/artists/minn.webp",
+    "width": 926,
+    "height": 1208,
+    "source_url": "https://docs.google.com/spreadsheets/d/1M49ic2p4hFMUIMmhCYIGbgzC5TWS_zh1FWciZAO-cCY/edit?gid=0"
+  },
+  {
+    "group": "artists",
+    "role": "portrait",
+    "src": "assets/img/artists/nathan.webp",
+    "width": 1004,
+    "height": 1304,
+    "source_url": "https://docs.google.com/spreadsheets/d/1M49ic2p4hFMUIMmhCYIGbgzC5TWS_zh1FWciZAO-cCY/edit?gid=0"
+  },
+  {
+    "group": "artists",
+    "role": "portrait",
+    "src": "assets/img/artists/sachin.webp",
+    "width": 1400,
+    "height": 936,
+    "source_url": "https://docs.google.com/spreadsheets/d/1M49ic2p4hFMUIMmhCYIGbgzC5TWS_zh1FWciZAO-cCY/edit?gid=0"
+  },
+  {
+    "group": "artists",
+    "role": "portrait",
+    "src": "assets/img/artists/wooyoung.webp",
+    "width": 1120,
+    "height": 1322,
+    "source_url": "https://docs.google.com/spreadsheets/d/1M49ic2p4hFMUIMmhCYIGbgzC5TWS_zh1FWciZAO-cCY/edit?gid=0"
   }
 ]

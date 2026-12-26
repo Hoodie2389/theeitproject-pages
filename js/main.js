@@ -48,6 +48,7 @@
     var toggle = menu.querySelector('[data-support-toggle]');
     var links = menu.querySelector('.support-menu__links');
     var openMenu = function () {
+      closeAboutMenus();
       closeSupportMenus();
       toggle.setAttribute('aria-expanded', 'true');
       links.hidden = false;
@@ -91,6 +92,56 @@
       var links = event.target.nextElementSibling;
       links.hidden = false;
       links.querySelector('a').focus();
+    }
+  });
+
+  /* ---- About pages: native dropdown with hover and keyboard support --- */
+  var aboutMenus = Array.from(document.querySelectorAll('[data-about-menu]'));
+  var closeAboutMenus = function () {
+    aboutMenus.forEach(function (menu) { menu.open = false; });
+  };
+  aboutMenus.forEach(function (menu) {
+    var summary = menu.querySelector('summary');
+    menu.addEventListener('mouseenter', function () {
+      if (window.matchMedia('(hover: hover)').matches) {
+        closeSupportMenus();
+        menu.open = true;
+      }
+    });
+    summary.addEventListener('click', function (event) {
+      closeSupportMenus();
+      if (event.detail > 0 && window.matchMedia('(hover: hover)').matches) {
+        event.preventDefault();
+        menu.open = true;
+      }
+    });
+    menu.addEventListener('mouseleave', function () {
+      if (!menu.contains(document.activeElement)) menu.open = false;
+    });
+    menu.addEventListener('focusout', function () {
+      window.setTimeout(function () {
+        if (!menu.contains(document.activeElement)) menu.open = false;
+      }, 0);
+    });
+    summary.addEventListener('keydown', function (event) {
+      if (event.key === 'ArrowDown') {
+        event.preventDefault();
+        closeSupportMenus();
+        menu.open = true;
+        menu.querySelector('a').focus();
+      }
+    });
+  });
+  document.addEventListener('click', function (event) {
+    if (!aboutMenus.some(function (menu) { return menu.contains(event.target); })) closeAboutMenus();
+  });
+  document.addEventListener('keydown', function (event) {
+    if (event.key !== 'Escape' || event.defaultPrevented) return;
+    var openMenu = aboutMenus.find(function (menu) { return menu.open; });
+    if (openMenu) {
+      event.preventDefault();
+      openMenu.open = false;
+      openMenu.querySelector('summary').focus();
     }
   });
 
@@ -147,6 +198,7 @@
     var previousOverflow = '';
     var closeNav = function (restoreFocus) {
       closeSupportMenus();
+      closeAboutMenus();
       var wasOpen = navLinks.classList.contains('open');
       navLinks.classList.remove('open');
       hamburger.classList.remove('open');
@@ -172,7 +224,7 @@
       if (e.defaultPrevented) return;
       if (e.key === 'Escape') closeNav(true);
       if (e.key === 'Tab' && navLinks.classList.contains('open')) {
-        var items = Array.from(navLinks.querySelectorAll('a, button')).filter(function (item) {
+        var items = Array.from(navLinks.querySelectorAll('a, button, summary')).filter(function (item) {
           return item.getClientRects().length > 0;
         }).concat(hamburger);
         var first = items[0];

@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css?v=20261213-10" />
+  <link rel="stylesheet" href="css/style.css?v=20261226-1" />
 </head>
 <body>
   <a class="skip-link" href="#mainContent">Skip to content</a>
@@ -41,7 +41,7 @@
       <nav aria-label="Primary">
         <ul class="nav-links" id="navLinks">
           <li><a href="index.html">Home</a></li>
-          <li><a href="about.html" class="active">About Us</a></li>
+          <li><details class="about-menu" data-about-menu><summary class="about-toggle active">About Us <span aria-hidden="true">▾</span></summary><ul class="about-menu__links"><li><a href="about.html" aria-current="page">About Us</a></li><li><a href="our-team.html">Our Team</a></li><li><a href="our-artists.html">Our Artists</a></li></ul></details></li>
           <li><a href="initiatives.html">Initiatives</a></li>
           <li><a href="partners.html">Partners</a></li>
           <li><a href="past-events.html">Past Events</a></li>
@@ -100,36 +100,6 @@
     </div>
   </section>
 
-  <!-- ===================== FOUNDER ===================== -->
-  <section class="pad-y">
-    <div class="container">
-      <div class="section-head center reveal" style="margin-bottom:28px;">
-        <span class="eyebrow">Our Founder</span>
-        <h2>Meet Ciara Zhang</h2>
-      </div>
-      <figure class="founder reveal">
-        <img src="assets/img/founder-ciara.png" alt="Ciara Zhang, founder of The EIT Project" />
-        <figcaption>
-          <span class="eyebrow">Founder</span>
-          <h2 style="margin-top:12px;">Ciara Zhang</h2>
-          <p>Ciara Zhang is a Young Steinway Artist, student innovator, and community advocate dedicated to bridging artistic expression with human connection. Her musical journey began at age eight, sparked by a quiet fascination with her mother's childhood piano in her grandparents' basement. Today, she uses performance as a medium for healing and empathy.</p>
-          <p>Alongside her artistic work, Ciara is the founder of The Offline Movement, a student-led initiative advocating for digital balance and genuine, face-to-face engagement among youth, and represented The Offline Movement’s branch AI:bility at the UN ECOSOC Forum in New York HQ. Guided by a belief in the power of presence — whether at the keys or within her community — Ciara aims to cultivate spaces where authentic human connection can flourish in our world.</p>
-          <span class="role">Founder, The EIT Project</span>
-          <div class="founder-social">
-            <a class="follow" href="https://www.instagram.com/_ciarazhang_/" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
-              Follow her @_ciarazhang_
-            </a>
-            <a class="follow" href="https://www.linkedin.com/in/ciara-zhang/" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3V9zm7 0h3.83l.53 2h.07c.52-.86 1.7-1.76 3.5-1.76 3.73 0 4.42 2.46 4.42 5.66V21h-4v-4.9c0-1.18-.02-2.7-1.65-2.7-1.65 0-1.9 1.29-1.9 2.62V21h-4V9z"/></svg>
-              Connect on LinkedIn
-            </a>
-          </div>
-        </figcaption>
-      </figure>
-    </div>
-  </section>
-
   <!-- ===================== BANNER ===================== -->
   <section class="banner">
     <div class="banner__bg"><img src="assets/img/hero-bg.jpg?v=20260822-2" alt="" loading="lazy" /></div>
@@ -180,6 +150,6 @@
     </div>
   </footer>
 
-  <script src="js/main.js?v=20261213-10"></script>
+  <script src="js/main.js?v=20261226-1"></script>
 </body>
 </html>
